@@ -41,3 +41,7 @@ Run the program and use the console menu to manage your tasks. Users can create,
 ## Author
 
 MacElyon Akinbanjo
+
+## License
+
+This project is licensed under the MIT License - see the LICENSE file for details
